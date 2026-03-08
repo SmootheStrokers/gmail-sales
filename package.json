@@ -1,0 +1,47 @@
+{
+  "name": "gmail-sales-agent",
+  "version": "1.0.0",
+  "description": "Intelligent Gmail agent for Client Sales Executives",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "setup": "npx tsx scripts/setup-auth.ts",
+    "agent:run": "npx tsx src/index.ts run",
+    "agent:start": "npx tsx src/index.ts start",
+    "agent:reset": "npx tsx src/index.ts reset",
+    "digest": "npx tsx src/index.ts digest",
+    "dashboard": "npx tsx src/index.ts dashboard",
+    "dashboard:dev": "vite",
+    "stats": "npx tsx src/index.ts stats",
+    "seed": "npx tsx scripts/seed-test-data.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "better-sqlite3": "^11.7.0",
+    "commander": "^13.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "googleapis": "^144.0.0",
+    "node-cron": "^3.0.3",
+    "open": "^10.1.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.12.0",
+    "@types/node-cron": "^3.0.11",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vite": "^7.3.1",
+    "vitest": "^3.0.4"
+  }
+}
